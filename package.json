@@ -1,0 +1,15 @@
+{
+  "name": "vp-demo-admin-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo internal admin portal for VulnPilot. Pins old dependency versions on purpose.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "handlebars": "4.7.6",
+    "node-fetch": "2.6.0",
+    "ws": "7.4.5"
+  }
+}
