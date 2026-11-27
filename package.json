@@ -8,7 +8,7 @@
     "start": "node src/index.js"
   },
   "dependencies": {
-    "handlebars": "4.7.6",
+    "handlebars": "4.7.7",
     "node-fetch": "2.6.0",
     "ws": "7.4.5"
   }
